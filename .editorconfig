@@ -1,0 +1,32 @@
+# Arquivo de configuração raiz do projeto
+root = true
+
+# Comportamento padrão para todos os arquivos
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# Backend Java / Spring Boot e arquivos XML
+[*.{java,kt,xml}]
+indent_size = 4
+max_line_length = 120
+
+# Frontend Angular / TypeScript e arquivos de estilo, json e yml/yaml
+[*.{ts,js,html,css,scss,json,yml,yaml}]
+indent_size = 2
+max_line_length = 100
+
+# Markdown
+[*.md]
+trim_trailing_whitespace = false
+
+# Scripts Windows
+[*.{bat,cmd,ps1}]
+end_of_line = crlf
+
+[Makefile]
+indent_style = tab
